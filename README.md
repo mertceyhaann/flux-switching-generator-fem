@@ -1,6 +1,6 @@
 # Finite Element Analysis of a Flux-Switching Generator
 
-> **Purpose:** prepared for my application to the TÜBİTAK 2247-C Intern Researcher Scholarship Programme (STAR).
+> **Purpose:** prepared for my application to the TÜBİTAK 2247-C Intern Researcher Program (STAR).
 
 2D transient finite element analysis of a 12/10 permanent magnet flux-switching generator in ANSYS Maxwell, at no load and at rated current.
 
